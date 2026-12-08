@@ -134,4 +134,7 @@ This module provides a responsive HR operations portal for employee management, 
 - Decision information
 - Updated approval status
 
-#### Security and Access
+#### Project Links:
+
+•	Application Link: https://appvbcs98486871-vb-ocuocictrng30.builder.eu-frankfurt-1.ocp.oraclecloud.com/ic/builder/rt/EmployeePortal_App/live/webApps/vbredwoodapp/
+
